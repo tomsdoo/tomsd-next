@@ -68,7 +68,7 @@
     "@types/react": "19.3.4",
     "babel-jest": "30.5.2",
     "babel-loader": "10.1.1",
-    "chromatic": "18.15.5",
+    "chromatic": "19.0.3",
     "eslint": "10.17.0",
     "eslint-config-next": "16.5.3",
     "eslint-plugin-storybook": "10.6.9",
