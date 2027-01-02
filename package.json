@@ -38,7 +38,7 @@
   "homepage": "https://github.com/tomsdoo/tomsd-next#readme",
   "dependencies": {
     "@apollo/client": "4.3.6",
-    "@apollo/server": "5.5.1",
+    "@apollo/server": "6.0.1",
     "@as-integrations/next": "4.1.0",
     "@reduxjs/toolkit": "2.16.0",
     "contentful": "11.12.10",
